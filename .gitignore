@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+
+# Environment — NEVER commit secrets
+.env
+
+# Vault processing folders — gitignore contents, keep structure via .gitkeep
+vault/Needs_Action/*
+vault/Done/*
+vault/Plans/*
+vault/Pending_Approval/*
+vault/Approved/*
+vault/Rejected/*
+vault/Logs/*
+vault/Inbox/*
+# But keep .gitkeep sentinels
+!vault/Needs_Action/.gitkeep
+!vault/Done/.gitkeep
+!vault/Plans/.gitkeep
+!vault/Pending_Approval/.gitkeep
+!vault/Approved/.gitkeep
+!vault/Rejected/.gitkeep
+!vault/Logs/.gitkeep
+!vault/Inbox/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.iml
